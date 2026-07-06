@@ -1,4 +1,4 @@
-# 
+# Turbo pump.fun sniper bot tools for Mac OS | New pump.fun sniper bot tools for PC Windows. Featuring portfolio management and sandwich detection — optimized for maximum performance on every platform.
 
 
 
